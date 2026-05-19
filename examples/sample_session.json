@@ -1,0 +1,30 @@
+{
+  "query": "Impact of AI on software engineering in 2025",
+  "model": "gpt-4o-mini",
+  "timestamp": "2025-03-15T14:30:22.123456",
+  "search_queries": [
+    "AI impact on software engineering 2025",
+    "AI coding assistants developer productivity",
+    "future of programming with AI tools"
+  ],
+  "results": [
+    {
+      "title": "AI Coding Assistants: A 2025 Survey",
+      "content": "Recent surveys show that over 70% of developers now use AI coding assistants daily...",
+      "url": "https://example.com/ai-coding-2025",
+      "score": 0.92,
+      "source": "tavily"
+    },
+    {
+      "title": "The State of Developer Tools 2025",
+      "content": "AI has fundamentally changed how software is written, tested, and deployed...",
+      "url": "https://example.com/dev-tools-2025",
+      "score": 0.87,
+      "source": "tavily"
+    }
+  ],
+  "report": "## AI's Impact on Software Engineering\n\n...",
+  "duration_seconds": 11.5,
+  "tokens_used": 2450,
+  "cost_estimate": 0.0032
+}
